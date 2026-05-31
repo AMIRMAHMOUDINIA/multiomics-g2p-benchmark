@@ -1,0 +1,14 @@
+name: multiomics-g2p-benchmark
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python>=3.10
+  - numpy
+  - pandas
+  - scikit-learn
+  - matplotlib
+  - scipy
+  - pytest
+  - jupyter
+  - nbformat

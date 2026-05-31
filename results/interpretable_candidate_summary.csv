@@ -1,0 +1,26 @@
+feature,modality,ridge_abs_coef,random_forest_importance,data_status,combined_rank_score,supported_by_model,supported_by_association_scan,synthetic_biological_role,validation_priority
+GENE_001,transcriptome,1.0517591015332886,0.31910731237698553,synthetic_demo,3.0,True,True,expression-level signal,higher_demo_priority
+SNP_003,genotype,1.0802887246498554,0.02061931612984268,synthetic_demo,7.0,True,True,marker-level signal,higher_demo_priority
+GENE_006,transcriptome,0.6283093210904558,0.15238065458098554,synthetic_demo,7.0,True,True,expression-level signal,higher_demo_priority
+GENE_002,transcriptome,0.5810009328628858,0.026030847133510032,synthetic_demo,10.0,True,True,expression-level signal,higher_demo_priority
+SNP_016,genotype,0.8492089297794233,0.01152357528063557,synthetic_demo,13.0,True,True,marker-level signal,higher_demo_priority
+GENE_005,transcriptome,0.53511683702555,0.011072704788047378,synthetic_demo,18.0,True,False,expression-level signal,model_rank_only
+METH_019,methylome,0.34858248298355693,0.030463973546719536,synthetic_demo,20.0,True,False,regulatory-layer signal,model_rank_only
+GENE_025,transcriptome,0.4441482620055633,0.010205917415785772,synthetic_demo,21.0,True,True,expression-level signal,higher_demo_priority
+GENE_035,transcriptome,0.36431171891296993,0.007795983489233073,synthetic_demo,34.0,True,True,expression-level signal,higher_demo_priority
+METH_027,methylome,0.35994733411503615,0.0060483766113725345,synthetic_demo,42.0,True,False,regulatory-layer signal,model_rank_only
+SNP_032,genotype,0.23131734769985696,0.025659870636965065,synthetic_demo,48.0,True,True,marker-level signal,higher_demo_priority
+METH_024,methylome,0.21258554035936925,0.015585962568029068,synthetic_demo,53.0,True,False,regulatory-layer signal,model_rank_only
+METH_008,methylome,0.40964286978238373,0.004635701765046556,synthetic_demo,54.0,True,False,regulatory-layer signal,model_rank_only
+GENE_039,transcriptome,0.33975662020565256,0.0051536832280950195,synthetic_demo,55.0,True,True,expression-level signal,higher_demo_priority
+GENE_024,transcriptome,0.28913788767047305,0.005906793279803859,synthetic_demo,56.0,True,False,expression-level signal,model_rank_only
+GENE_009,transcriptome,0.2339114658958769,0.009125641885677552,synthetic_demo,58.0,True,True,expression-level signal,higher_demo_priority
+GENE_020,transcriptome,0.24040216919215193,0.0074332364185075075,synthetic_demo,59.0,True,False,expression-level signal,model_rank_only
+METH_003,methylome,0.25133793925712133,0.005848039406551838,synthetic_demo,64.0,True,False,regulatory-layer signal,model_rank_only
+GENE_003,transcriptome,0.1654210294662208,0.014019172792070092,synthetic_demo,68.0,True,True,expression-level signal,higher_demo_priority
+GENE_023,transcriptome,0.21187947965920811,0.007075948719800133,synthetic_demo,69.0,True,True,expression-level signal,higher_demo_priority
+GENE_010,transcriptome,0.2112923790263494,0.007270177307899575,synthetic_demo,69.0,True,True,expression-level signal,higher_demo_priority
+METH_011,methylome,0.18628629559076645,0.009865211899882233,synthetic_demo,70.0,True,False,regulatory-layer signal,model_rank_only
+GENE_022,transcriptome,0.3855350827829883,0.0032268048926596777,synthetic_demo,72.0,True,False,expression-level signal,model_rank_only
+GENE_011,transcriptome,0.31833075179455506,0.0037319287147802673,synthetic_demo,75.0,True,False,expression-level signal,model_rank_only
+METH_026,methylome,0.38910308736116256,0.0023845028817752693,synthetic_demo,79.0,True,False,regulatory-layer signal,model_rank_only

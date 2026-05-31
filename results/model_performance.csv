@@ -1,0 +1,5 @@
+model,validation_scheme,r2_mean,r2_sd,rmse_mean,mae_mean,data_status
+ridge_regression,5fold_cv,-0.6341212666214997,0.2580736574187826,3.644605102720996,2.872590631262409,synthetic_demo
+ridge_regression,population_holdout_group_cv,-0.4031763619238564,,3.4295234044652747,2.845896578078312,synthetic_demo
+random_forest,5fold_cv,0.320691872874943,0.09885138914455582,2.3610166113021576,1.8807762045486922,synthetic_demo
+random_forest,population_holdout_group_cv,0.2134393795890842,,2.5676968053858427,2.089403253589779,synthetic_demo

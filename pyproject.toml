@@ -1,0 +1,12 @@
+[project]
+name = "multiomics-g2p-benchmark"
+version = "0.1.0"
+description = "Small reproducible practice demo for plant-breeding data analysis concepts."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Amir Mahmoudinia"}]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
